@@ -1,4 +1,4 @@
-/* Descendant: all p inside div */
+ /* Descendant: all p inside div */
 div p {
   color: blue;
 }
